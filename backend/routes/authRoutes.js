@@ -7,7 +7,6 @@ const User = require("../models/User");
 const AuditLog = require("../models/AuditLog");
 const SecurityAlert = require("../models/SecurityAlert");
 const { protect } = require("../middleware/authMiddleware");
-const { protect } = require("../middleware/authMiddleware");
 
 const router = express.Router();
 
